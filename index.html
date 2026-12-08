@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected final-year data analytics, project management, economics, and systems development work by Itumeleng Kgopa.">
+  <meta name="theme-color" content="#f4f1e8">
+  <title>Itumeleng Kgopa — Portfolio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f4f1e8;
+      --ink: #1f2926;
+      --muted: #64706a;
+      --line: rgba(31, 41, 38, .17);
+      --gold: #d99735;
+      --blue: #7899a5;
+      --rose: #a67a8b;
+      --green: #7f9a73;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.6 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    a { color: inherit; }
+    .layout { min-height: 100vh; display: grid; grid-template-columns: 250px minmax(0, 1fr); }
+    aside {
+      position: sticky; top: 0; height: 100vh; padding: 38px 30px 24px;
+      border-right: 1px solid var(--line); display: flex; flex-direction: column;
+    }
+    .mark {
+      width: 54px; height: 54px; margin-bottom: 36px; border: 1px solid var(--ink);
+      border-radius: 50%; display: grid; place-items: center; font: 23px Georgia, serif;
+    }
+    .nav-label, .eyebrow, .course-number, .tag, .footer-note {
+      text-transform: uppercase; letter-spacing: .14em;
+    }
+    .nav-label { color: var(--muted); font-size: 10px; margin: 0 0 12px; }
+    nav { display: grid; gap: 5px; }
+    nav a { text-decoration: none; padding: 7px 0; font-size: 13px; }
+    nav a:hover, nav a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
+    .side-note { margin-top: auto; color: var(--muted); font-size: 11px; }
+    main { min-width: 0; }
+    .hero {
+      min-height: 64vh; padding: 72px 7vw 52px; display: flex; flex-direction: column;
+      justify-content: flex-end; border-bottom: 1px solid var(--line);
+    }
+    .eyebrow { font-size: 11px; margin-bottom: 18px; }
+    h1 {
+      max-width: 950px; margin: 0 0 24px; font: 400 clamp(58px, 9vw, 116px)/.88 Georgia, "Times New Roman", serif;
+      letter-spacing: -.055em;
+    }
+    .intro { max-width: 650px; margin: 0; color: var(--muted); font-size: 18px; }
+    .intro-meta { margin-top: 20px; font-size: 12px; letter-spacing: .08em; }
+    .course { padding: 48px 7vw 60px; border-bottom: 1px solid var(--line); scroll-margin-top: 18px; }
+    .course-head { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 24px; margin-bottom: 30px; }
+    .course-number { padding-top: 8px; font-size: 10px; color: var(--muted); }
+    h2 { margin: 0 0 10px; font: 400 clamp(38px, 5vw, 66px)/1 Georgia, "Times New Roman", serif; letter-spacing: -.04em; }
+    .course-description { max-width: 690px; color: var(--muted); margin: 0; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .card {
+      min-height: 250px; padding: 23px; border: 1px solid var(--line);
+      background: rgba(255,255,255,.2); display: flex; flex-direction: column;
+    }
+    .card::before { content: ""; width: 46px; height: 4px; margin-bottom: 34px; background: var(--accent); }
+    h3 { margin: 0 0 9px; font: 400 26px/1.15 Georgia, "Times New Roman", serif; }
+    .card p { margin: 0 0 16px; color: var(--muted); font-size: 14px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 9px; }
+    .tag { border: 1px solid var(--line); border-radius: 999px; padding: 4px 8px; font-size: 9px; line-height: 1.4; }
+    details { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+    summary { cursor: pointer; font-size: 12px; font-weight: 650; }
+    .detail { padding-top: 10px; font-size: 13px; color: var(--muted); }
+    .detail p { margin: 0 0 10px; font-size: 13px; }
+    .detail strong { color: var(--ink); }
+    footer { padding: 32px 7vw 40px; }
+    .footer-note { margin: 0 0 7px; font-size: 10px; }
+    footer p:last-child { color: var(--muted); font-size: 12px; margin: 0; }
+    @media (max-width: 760px) {
+      .layout { grid-template-columns: 1fr; }
+      aside { position: static; height: auto; padding: 18px 22px; border-right: 0; border-bottom: 1px solid var(--line); }
+      .mark, .side-note, .nav-label { display: none; }
+      nav { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+      nav a { padding: 4px 0; font-size: 11px; }
+      .hero { min-height: 56vh; padding: 54px 22px 40px; }
+      h1 { font-size: clamp(54px, 15vw, 78px); }
+      .intro { font-size: 16px; }
+      .course { padding: 38px 22px 44px; }
+      .course-head { grid-template-columns: 1fr; gap: 8px; }
+      .course-number { padding: 0; }
+      .cards { grid-template-columns: 1fr; }
+      .card { min-height: 220px; }
+      footer { padding: 28px 22px 34px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <aside aria-label="Portfolio navigation">
+      <div class="mark" aria-hidden="true">IK</div>
+      <p class="nav-label">Explore</p>
+      <nav>
+        <a href="#data-analytics">Data Analytics</a>
+        <a href="#project-management">Project Management</a>
+        <a href="#economics">South African Economics</a>
+        <a href="#systems-development">Systems Development</a>
+      </nav>
+      <p class="side-note">Final-year coursework<br>Selected projects & research</p>
+    </aside>
+    <main>
+      <header class="hero">
+        <div class="eyebrow">Portfolio / Final year</div>
+        <h1>Itumeleng<br>Kgopa</h1>
+        <p class="intro">Selected work in data analytics, project management, South African economics, and systems development. Each case study highlights the question, approach, and learning behind the coursework.</p>
+        <div class="intro-meta">Final-Year Coursework · Rhodes University</div>
+      </header>
+
+      <section class="course" id="data-analytics">
+        <div class="course-head">
+          <div class="course-number">Course 01</div>
+          <div><h2>Data Analytics</h2><p class="course-description">Business and data analysis using Tableau workbooks, dashboards, and data-preparation flows.</p></div>
+        </div>
+        <div class="cards">
+          <article class="card" style="--accent:var(--gold)">
+            <h3>Sleep &amp; Activity Dashboard</h3>
+            <p>An interactive Tableau dashboard exploring joined activity and daily-steps data, with summary worksheets and dashboard views.</p>
+            <details><summary>View project notes</summary><div class="detail"><p><strong>Approach:</strong> Prepare and combine activity datasets, compare measures across worksheets, then present the analysis in a dashboard.</p><p><strong>Tools:</strong> Tableau · Q1Joined · dailySteps_merged</p></div></details>
+            <div class="tags"><span class="tag">Tableau</span><span class="tag">Dashboard</span><span class="tag">Data visualization</span></div>
+          </article>
+          <article class="card" style="--accent:var(--gold)">
+            <h3>Airbnb &amp; Regional Business Analysis</h3>
+            <p>Tableau analysis using Airbnb listings and regional business data, exploring room-price patterns, product categories, and regional revenue.</p>
+            <details><summary>View project notes</summary><div class="detail"><p><strong>Focus:</strong> Use visual analysis to compare listing characteristics and business performance across categories and regions.</p><p><strong>Dataset:</strong> AB_NYC_2019, alongside regional business analysis exercises.</p></div></details>
+            <div class="tags"><span class="tag">Tableau</span><span class="tag">Airbnb</span><span class="tag">Regional analysis</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="course" id="project-management">
+        <div class="course-head">
+          <div class="course-number">Course 02</div>
+          <div><h2>Project Management</h2><p class="course-description">Project scheduling and control work using Microsoft Project.</p></div>
+        </div>
+        <div class="cards">
+          <article class="card" style="--accent:var(--blue)">
+            <h3>Project Scheduling &amp; Resource Planning</h3>
+            <p>Microsoft Project coursework covering Gantt scheduling, task dependencies, network diagrams, baselines, resource levelling, and schedule variance.</p>
+            <details><summary>View project notes</summary><div class="detail"><p><strong>Methods:</strong> Represent task sequence and duration, establish a baseline, and examine the schedule effects of resource levelling.</p><p><strong>Tool:</strong> Microsoft Project</p></div></details>
+            <div class="tags"><span class="tag">Gantt chart</span><span class="tag">Baseline</span><span class="tag">Resource planning</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="course" id="economics">
+        <div class="course-head">
+          <div class="course-number">Course 03</div>
+          <div><h2>South African Economics</h2><p class="course-description">Applied econometrics, South African economic policy, international trade, and monetary-policy analysis.</p></div>
+        </div>
+        <div class="cards">
+          <article class="card" style="--accent:var(--rose)">
+            <h3>Education &amp; Entrepreneur Earnings</h3>
+            <p>Econometrics assignment using regression evidence from 750 observations to examine the relationship between education and monthly entrepreneurial earnings.</p>
+            <details><summary>View selected findings</summary><div class="detail"><p>The assignment reports an estimated increase of approximately <strong>R231 in monthly earnings per additional year of education</strong>. The reported coefficient is statistically significant; the model reports an R² of 0.0309.</p></div></details>
+            <div class="tags"><span class="tag">Econometrics</span><span class="tag">Regression</span><span class="tag">Entrepreneurship</span></div>
+          </article>
+          <article class="card" style="--accent:var(--rose)">
+            <h3>GEAR, the RDP &amp; South Africa’s Development Path</h3>
+            <p>Essay examining whether the Growth, Employment and Redistribution strategy represented a break from the Reconstruction and Development Programme.</p>
+            <details><summary>View project notes</summary><div class="detail"><p>The essay compares development priorities and policy tools, considering how growth, redistribution, employment, and macroeconomic stability were balanced during South Africa’s democratic transition.</p></div></details>
+            <div class="tags"><span class="tag">GEAR</span><span class="tag">RDP</span><span class="tag">Economic policy</span></div>
+          </article>
+          <article class="card" style="--accent:var(--rose)">
+            <h3>South Africa’s Comparative Advantage</h3>
+            <p>International trade analysis of South African export specialisation from 1995–2022.</p>
+            <details><summary>View selected findings</summary><div class="detail"><p>The assignment identifies non-ferrous metals, other ores and metals, and machinery and transport equipment among areas of comparative advantage. It reports 2022 export shares of 17.9%, 14.5%, and 14.2% respectively.</p></div></details>
+            <div class="tags"><span class="tag">ECO312</span><span class="tag">International trade</span><span class="tag">Comparative advantage</span></div>
+          </article>
+          <article class="card" style="--accent:var(--rose)">
+            <h3>Trade Diversification &amp; Value-Added Manufacturing</h3>
+            <p>Applied trade assignment on key sectors driving South Africa’s economy and options for diversifying exports.</p>
+            <details><summary>View project notes</summary><div class="detail"><p>The recommendation is to expand value-added manufacturing: process more domestic inputs into higher-value exports, build industrial capability, and reduce reliance on volatile raw-material exports.</p></div></details>
+            <div class="tags"><span class="tag">ECO312</span><span class="tag">Trade policy</span><span class="tag">Manufacturing</span></div>
+          </article>
+          <article class="card" style="--accent:var(--rose)">
+            <h3>Rhodes Student Price Index &amp; Monetary Policy Memo</h3>
+            <p>An MPC memorandum evaluating a weighted student food-basket price index alongside official CPI, inflation risks, and the policy-rate outlook.</p>
+            <details><summary>View selected findings</summary><div class="detail"><p>The seven-week student basket index ended at <strong>99.19</strong> against a base of 100. The memo contrasts this narrow measure with July 2026 headline CPI of 4.3% and discusses the limitations of using a small basket as a policy indicator.</p></div></details>
+            <div class="tags"><span class="tag">RSPI</span><span class="tag">Monetary policy</span><span class="tag">Inflation</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="course" id="systems-development">
+        <div class="course-head">
+          <div class="course-number">Course 04</div>
+          <div><h2>Systems Development</h2><p class="course-description">PHP-based web application coursework for community services and local-government information.</p></div>
+        </div>
+        <div class="cards">
+          <article class="card" style="--accent:var(--green)">
+            <h3>Community Services &amp; Fault-Reporting Portal</h3>
+            <p>PHP application project organized around service-fault tickets, notices, ward and councillor information, user profiles, contact messages, and reporting pages.</p>
+            <details><summary>View project notes</summary><div class="detail"><p><strong>Project areas:</strong> Ticket and fault reporting, community notices, ward information, account/profile pages, and reporting views.</p><p>Source code is not published in this portfolio.</p></div></details>
+            <div class="tags"><span class="tag">PHP</span><span class="tag">Web application</span><span class="tag">Community information</span></div>
+          </article>
+        </div>
+      </section>
+
+      <footer>
+        <p class="footer-note">Selected academic work</p>
+        <p>Descriptions and findings are based on coursework files. Student identifiers, grading feedback, and raw application source are not included.</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
